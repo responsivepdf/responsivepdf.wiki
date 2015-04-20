@@ -1,6 +1,6 @@
-###How to use ResponsivePDF Acrobat plugin
+##How to use ResponsivePDF Acrobat plugin
 
-#Method 1 - Design content for Mobile in Acrobat
+###Method 1 - Design content for Mobile in Acrobat
 
 * open the document in Acrobat
 * Choose menu Responsive PDF -> Add Mobile Layout From Current Content
@@ -9,7 +9,7 @@
 * Choose menu Responsive PDF -> Create Responsive PDF
 * Plugin will generate document by merging original and mobile content on each page and set the OCG Layers with required properties
 
-#Method 2 - Design content for Mobile in external application
+###Method 2 - Design content for Mobile in external application
 
 * prepare separate files for original and mobile content
 * open original file in Acrobat
