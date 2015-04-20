@@ -4,7 +4,7 @@
 
 * open the document in Acrobat
 * Choose menu Responsive PDF -> Add Mobile Layout From Current Content
-* Plugin will duplicate all pages from original document in collated order. Every even number is intended to be used for mobile content
+* Plugin will duplicate all pages from original document in collated order. Every even page is intended to be used for mobile content
 * Edit content for mobile
 * Choose menu Responsive PDF -> Create Responsive PDF
 * Plugin will generate document by merging original and mobile content on each page and set the OCG Layers with required properties
