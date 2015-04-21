@@ -19,4 +19,4 @@
 * Plugin will generate document by merging original and mobile content on each page and set the OCG Layers with required properties
 
 ##Comments
-*Zoom level for mobile content is hardcoded to 40% 
+* Zoom level for mobile content is hardcoded to 40% 
