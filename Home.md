@@ -2,7 +2,7 @@
 
 ###Method 1 - Design content for Mobile in Acrobat
 
-* open the document in Acrobat
+* Open the document in Acrobat
 * Choose menu Responsive PDF -> Add Mobile Layout From Current Content
 * Plugin will duplicate all pages from original document in collated order. Every even page is intended to be used for mobile content
 * Edit content for mobile
