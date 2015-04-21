@@ -20,3 +20,6 @@
 
 ##Comments
 * Zoom level for mobile content is hardcoded to 40% 
+
+##Samples:
+![](https://github.com/responsivepdf/responsivepdf/blob/master/Samples/Baggit_final.pdf)
